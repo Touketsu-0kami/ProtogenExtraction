@@ -1,0 +1,109 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_CharacterCreationMeshPresetTable_Hair",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "Pal/Content/Pal/DataTable/CharacteCreation/DT_CharacterCreationMeshPresetTable_Hair",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "ScriptStruct'PalCharacterCreationMeshPresetDataRow'",
+        "ObjectPath": "/Script/Pal"
+      }
+    },
+    "Rows": {
+      "Default": {
+        "SkeletalMesh": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/SK_Empty.SK_Empty",
+          "SubPathString": ""
+        },
+        "SkeletalMesh_MaleHead": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "/Game/Pal/DataTable/CharacteCreation/T_dummy_icon.T_dummy_icon",
+          "SubPathString": ""
+        },
+        "ABPAsset": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayBodyColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayBrowColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayHairColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      },
+      "Type1": {
+        "SkeletalMesh": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/SK_Empty.SK_Empty",
+          "SubPathString": ""
+        },
+        "SkeletalMesh_MaleHead": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "/Game/Pal/DataTable/CharacteCreation/T_dummy_icon.T_dummy_icon",
+          "SubPathString": ""
+        },
+        "ABPAsset": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayBodyColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayBrowColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayHairColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_PD_Base_Screens",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Package": "Pal/Content/Pal/Model/Character/Player/Body/PD/Textures/Base/MI_PD_Base_Screens",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_PD_Base_Metal'",
+        "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Textures/Base/MI_PD_Base_Metal.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "Roughness Intensity",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "7EEF9CBA-4DA255E7-4A1294AF-3F6A0AB7"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "RefractionDepthBias",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "Emission Tint",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          "ParameterValue": {
+            "R": 10.0,
+            "G": 10.0,
+            "B": 10.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "FC350081-4BE1CCFB-975E529C-C5A5E9F3"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "BC",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Base_Screens_BC'",
+            "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Textures/Base/T_Base_Screens_BC.0"
+          },
+          "ExpressionGUID": "F7CB4F09-46F57F43-6DD11190-770EBF4E"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "E",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Base_Screens_E'",
+            "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Textures/Base/T_Base_Screens_E.0"
+          },
+          "ExpressionGUID": "39BCCF4C-4F64F294-86473BB3-D36D646C"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "N",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Base_Screens_N'",
+            "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Textures/Base/T_Base_Screens_N.0"
+          },
+          "ExpressionGUID": "C9A1313F-4B512957-4C84ED83-08BF8644"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "Opacity",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_EV_BlankWhite_01'",
+            "ObjectPath": "Engine/Content/EngineVolumetrics/Fogsheet/Materials/T_EV_BlankWhite_01.0"
+          },
+          "ExpressionGUID": "D5067A17-4B3515DD-B83608BD-0D8CC7EF"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "ORM",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Base_Screens_ORM'",
+            "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Textures/Base/T_Base_Screens_ORM.0"
+          },
+          "ExpressionGUID": "12FECCCC-45F2B7D3-D1EC81A8-0D2A74FC"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_Masked",
+        "OpacityMaskClipValue": 0.3333
+      },
+      "TextureStreamingData": [
+        {
+          "SamplingScale": 1.0,
+          "UVChannelIndex": 0,
+          "TextureName": "T_Base_Screens_BC"
+        },
+        {
+          "SamplingScale": 1.0,
+          "UVChannelIndex": 0,
+          "TextureName": "T_Base_Screens_E"
+        },
+        {
+          "SamplingScale": 1.0,
+          "UVChannelIndex": 0,
+          "TextureName": "T_Base_Screens_N"
+        },
+        {
+          "SamplingScale": 1.0,
+          "UVChannelIndex": 0,
+          "TextureName": "T_Base_Screens_ORM"
+        },
+        {
+          "SamplingScale": 1.0,
+          "UVChannelIndex": 0,
+          "TextureName": "T_EV_BlankWhite_01"
+        }
+      ]
+    },
+    "LoadedMaterialResources": [],
+    "CachedData": {
+      "ParentLayerIndexRemap": []
+    }
+  }
+]

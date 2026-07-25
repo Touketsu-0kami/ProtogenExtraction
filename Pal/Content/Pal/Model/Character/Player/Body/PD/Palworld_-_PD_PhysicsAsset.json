@@ -1,0 +1,1613 @@
+[
+  {
+    "Type": "PhysicsAsset",
+    "Name": "Palworld_-_PD_PhysicsAsset",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsAsset'",
+    "Package": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset",
+    "Properties": {
+      "BoundsBodies": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "SkeletalBodySetups": [
+        {
+          "ObjectName": "SkeletalBodySetup'Palworld_-_PD_PhysicsAsset:SkeletalBodySetup_0'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.12"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'Palworld_-_PD_PhysicsAsset:SkeletalBodySetup_1'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.13"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'Palworld_-_PD_PhysicsAsset:SkeletalBodySetup_2'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.16"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'Palworld_-_PD_PhysicsAsset:SkeletalBodySetup_3'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.17"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'Palworld_-_PD_PhysicsAsset:SkeletalBodySetup_4'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.18"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'Palworld_-_PD_PhysicsAsset:SkeletalBodySetup_5'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.19"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'Palworld_-_PD_PhysicsAsset:SkeletalBodySetup_6'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.20"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'Palworld_-_PD_PhysicsAsset:SkeletalBodySetup_7'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.21"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'Palworld_-_PD_PhysicsAsset:SkeletalBodySetup_8'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.22"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'Palworld_-_PD_PhysicsAsset:SkeletalBodySetup_9'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.23"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'Palworld_-_PD_PhysicsAsset:SkeletalBodySetup_10'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.14"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'Palworld_-_PD_PhysicsAsset:SkeletalBodySetup_11'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.15"
+        }
+      ],
+      "ConstraintSetup": [
+        {
+          "ObjectName": "PhysicsConstraintTemplate'Palworld_-_PD_PhysicsAsset:PhysicsConstraintTemplate_0'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.1"
+        },
+        {
+          "ObjectName": "PhysicsConstraintTemplate'Palworld_-_PD_PhysicsAsset:PhysicsConstraintTemplate_1'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.2"
+        },
+        {
+          "ObjectName": "PhysicsConstraintTemplate'Palworld_-_PD_PhysicsAsset:PhysicsConstraintTemplate_2'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.4"
+        },
+        {
+          "ObjectName": "PhysicsConstraintTemplate'Palworld_-_PD_PhysicsAsset:PhysicsConstraintTemplate_3'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.5"
+        },
+        {
+          "ObjectName": "PhysicsConstraintTemplate'Palworld_-_PD_PhysicsAsset:PhysicsConstraintTemplate_4'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.6"
+        },
+        {
+          "ObjectName": "PhysicsConstraintTemplate'Palworld_-_PD_PhysicsAsset:PhysicsConstraintTemplate_5'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.7"
+        },
+        {
+          "ObjectName": "PhysicsConstraintTemplate'Palworld_-_PD_PhysicsAsset:PhysicsConstraintTemplate_6'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.8"
+        },
+        {
+          "ObjectName": "PhysicsConstraintTemplate'Palworld_-_PD_PhysicsAsset:PhysicsConstraintTemplate_7'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.9"
+        },
+        {
+          "ObjectName": "PhysicsConstraintTemplate'Palworld_-_PD_PhysicsAsset:PhysicsConstraintTemplate_8'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.10"
+        },
+        {
+          "ObjectName": "PhysicsConstraintTemplate'Palworld_-_PD_PhysicsAsset:PhysicsConstraintTemplate_9'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.11"
+        },
+        {
+          "ObjectName": "PhysicsConstraintTemplate'Palworld_-_PD_PhysicsAsset:PhysicsConstraintTemplate_10'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.3"
+        }
+      ],
+      "ThumbnailInfo": null
+    },
+    "CollisionDisableTable": [
+      {
+        "Key": {
+          "Indices": [
+            0,
+            1
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            0,
+            2
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            1,
+            2
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            0,
+            3
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            1,
+            3
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            2,
+            3
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            0,
+            4
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            1,
+            4
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            2,
+            4
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            3,
+            4
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            0,
+            5
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            1,
+            5
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            2,
+            5
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            3,
+            5
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            4,
+            5
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            0,
+            6
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            1,
+            6
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            2,
+            6
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            3,
+            6
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            4,
+            6
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            5,
+            6
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            0,
+            7
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            1,
+            7
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            2,
+            7
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            3,
+            7
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            4,
+            7
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            5,
+            7
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            6,
+            7
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            0,
+            8
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            1,
+            8
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            2,
+            8
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            3,
+            8
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            4,
+            8
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            5,
+            8
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            6,
+            8
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            7,
+            8
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            0,
+            9
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            1,
+            9
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            2,
+            9
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            3,
+            9
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            4,
+            9
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            5,
+            9
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            6,
+            9
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            7,
+            9
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            8,
+            9
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            0,
+            10
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            1,
+            10
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            2,
+            10
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            3,
+            10
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            4,
+            10
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            5,
+            10
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            6,
+            10
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            7,
+            10
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            8,
+            10
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            9,
+            10
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            0,
+            11
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            1,
+            11
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            2,
+            11
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            3,
+            11
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            4,
+            11
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            5,
+            11
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            6,
+            11
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            7,
+            11
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            8,
+            11
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            9,
+            11
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            10,
+            11
+          ]
+        },
+        "Value": false
+      }
+    ]
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "pelvis",
+        "ConstraintBone1": "pelvis",
+        "ConstraintBone2": "root",
+        "Pos2": {
+          "X": 1.9451552E-07,
+          "Y": -0.27201188,
+          "Z": 95.03085
+        },
+        "PriAxis2": {
+          "X": 3.2639524E-10,
+          "Y": -0.08253479,
+          "Z": 0.9965882
+        },
+        "SecAxis2": {
+          "X": -7.895791E-09,
+          "Y": 0.9965882,
+          "Z": 0.08253479
+        },
+        "ProfileInstance": {
+          "ConeLimit": {
+            "Swing1Motion": "ACM_Limited",
+            "Swing2Motion": "ACM_Limited"
+          },
+          "TwistLimit": {
+            "TwistMotion": "ACM_Limited"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_1",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "spine_03",
+        "ConstraintBone1": "spine_03",
+        "ConstraintBone2": "pelvis",
+        "Pos2": {
+          "X": 27.00384,
+          "Y": -0.28290534,
+          "Z": 5.9216858E-05
+        },
+        "PriAxis2": {
+          "X": 0.99657226,
+          "Y": -0.08272654,
+          "Z": 2.2197598E-06
+        },
+        "SecAxis2": {
+          "X": 0.08272654,
+          "Y": 0.99657226,
+          "Z": 5.186553E-07
+        },
+        "ProfileInstance": {
+          "ConeLimit": {
+            "Swing1Motion": "ACM_Limited",
+            "Swing2Motion": "ACM_Limited"
+          },
+          "TwistLimit": {
+            "TwistMotion": "ACM_Limited"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_10",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "calf_r",
+        "ConstraintBone1": "calf_r",
+        "ConstraintBone2": "thigh_r",
+        "Pos2": {
+          "X": 43.02785,
+          "Y": -6.7197165E-05,
+          "Z": 6.4293827E-06
+        },
+        "PriAxis2": {
+          "X": 0.9925097,
+          "Y": 0.122165665,
+          "Z": 4.7543892E-07
+        },
+        "SecAxis2": {
+          "X": -0.122165665,
+          "Y": 0.9925097,
+          "Z": -2.4853762E-08
+        },
+        "ProfileInstance": {
+          "ConeLimit": {
+            "Swing1Motion": "ACM_Limited",
+            "Swing2Motion": "ACM_Limited"
+          },
+          "TwistLimit": {
+            "TwistMotion": "ACM_Limited"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "clavicle_l",
+        "ConstraintBone1": "clavicle_l",
+        "ConstraintBone2": "spine_03",
+        "Pos2": {
+          "X": 11.831497,
+          "Y": 2.9255571,
+          "Z": -5.218967
+        },
+        "PriAxis2": {
+          "X": 0.07793675,
+          "Y": -0.46668133,
+          "Z": -0.8809849
+        },
+        "SecAxis2": {
+          "X": -0.14508039,
+          "Y": 0.86895686,
+          "Z": -0.47314438
+        },
+        "ProfileInstance": {
+          "ConeLimit": {
+            "Swing1Motion": "ACM_Limited",
+            "Swing2Motion": "ACM_Limited"
+          },
+          "TwistLimit": {
+            "TwistMotion": "ACM_Limited"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_3",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "lowerarm_l",
+        "ConstraintBone1": "lowerarm_l",
+        "ConstraintBone2": "clavicle_l",
+        "Pos2": {
+          "X": 28.988634,
+          "Y": 10.633904,
+          "Z": -0.00046128564
+        },
+        "PriAxis2": {
+          "X": 0.8910054,
+          "Y": 0.45399275,
+          "Z": -8.439368E-06
+        },
+        "SecAxis2": {
+          "X": -0.45399275,
+          "Y": 0.8910054,
+          "Z": -7.643831E-06
+        },
+        "ProfileInstance": {
+          "ConeLimit": {
+            "Swing1Motion": "ACM_Limited",
+            "Swing2Motion": "ACM_Limited"
+          },
+          "TwistLimit": {
+            "TwistMotion": "ACM_Limited"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_4",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "head",
+        "ConstraintBone1": "head",
+        "ConstraintBone2": "spine_03",
+        "Pos2": {
+          "X": 23.761688,
+          "Y": 5.2718143,
+          "Z": 2.4394985E-05
+        },
+        "PriAxis2": {
+          "X": 0.98987734,
+          "Y": 0.1419254,
+          "Z": 5.882309E-07
+        },
+        "SecAxis2": {
+          "X": -0.1419254,
+          "Y": 0.98987734,
+          "Z": -8.99561E-08
+        },
+        "ProfileInstance": {
+          "ConeLimit": {
+            "Swing1Motion": "ACM_Limited",
+            "Swing2Motion": "ACM_Limited"
+          },
+          "TwistLimit": {
+            "TwistMotion": "ACM_Limited"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_5",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "clavicle_r",
+        "ConstraintBone1": "clavicle_r",
+        "ConstraintBone2": "spine_03",
+        "Pos2": {
+          "X": 11.831535,
+          "Y": 2.9255674,
+          "Z": 5.2189126
+        },
+        "PriAxis2": {
+          "X": -0.07796934,
+          "Y": 0.46667552,
+          "Z": -0.8809851
+        },
+        "SecAxis2": {
+          "X": 0.14507739,
+          "Y": -0.8689576,
+          "Z": -0.473144
+        },
+        "ProfileInstance": {
+          "ConeLimit": {
+            "Swing1Motion": "ACM_Limited",
+            "Swing2Motion": "ACM_Limited"
+          },
+          "TwistLimit": {
+            "TwistMotion": "ACM_Limited"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_6",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "lowerarm_r",
+        "ConstraintBone1": "lowerarm_r",
+        "ConstraintBone2": "clavicle_r",
+        "Pos2": {
+          "X": -28.988613,
+          "Y": -10.633882,
+          "Z": 0.0012779998
+        },
+        "PriAxis2": {
+          "X": 0.8910047,
+          "Y": 0.45399386,
+          "Z": 0.00051514833
+        },
+        "SecAxis2": {
+          "X": -0.45399392,
+          "Y": 0.8910048,
+          "Z": 4.9978657E-06
+        },
+        "ProfileInstance": {
+          "ConeLimit": {
+            "Swing1Motion": "ACM_Limited",
+            "Swing2Motion": "ACM_Limited"
+          },
+          "TwistLimit": {
+            "TwistMotion": "ACM_Limited"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_7",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "thigh_l",
+        "ConstraintBone1": "thigh_l",
+        "ConstraintBone2": "pelvis",
+        "Pos2": {
+          "X": -2.2564838,
+          "Y": -0.7973077,
+          "Z": -10.800359
+        },
+        "PriAxis2": {
+          "X": 0.9996263,
+          "Y": 0.027337553,
+          "Z": -8.7666846E-10
+        },
+        "SecAxis2": {
+          "X": -0.027337553,
+          "Y": 0.9996263,
+          "Z": -4.5194285E-16
+        },
+        "ProfileInstance": {
+          "ConeLimit": {
+            "Swing1Motion": "ACM_Limited",
+            "Swing2Motion": "ACM_Limited"
+          },
+          "TwistLimit": {
+            "TwistMotion": "ACM_Limited"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_8",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "calf_l",
+        "ConstraintBone1": "calf_l",
+        "ConstraintBone2": "thigh_l",
+        "Pos2": {
+          "X": -43.027836,
+          "Y": 6.924003E-05,
+          "Z": 2.7930353E-06
+        },
+        "PriAxis2": {
+          "X": 0.9925097,
+          "Y": 0.12216568,
+          "Z": 9.412645E-10
+        },
+        "SecAxis2": {
+          "X": -0.12216568,
+          "Y": 0.9925097,
+          "Z": 6.4064807E-09
+        },
+        "ProfileInstance": {
+          "ConeLimit": {
+            "Swing1Motion": "ACM_Limited",
+            "Swing2Motion": "ACM_Limited"
+          },
+          "TwistLimit": {
+            "TwistMotion": "ACM_Limited"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_9",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "thigh_r",
+        "ConstraintBone1": "thigh_r",
+        "ConstraintBone2": "pelvis",
+        "Pos2": {
+          "X": -2.256445,
+          "Y": -0.79730475,
+          "Z": 10.8004
+        },
+        "PriAxis2": {
+          "X": -0.9996263,
+          "Y": -0.027337553,
+          "Z": -1.5012716E-07
+        },
+        "SecAxis2": {
+          "X": 0.027337553,
+          "Y": -0.9996263,
+          "Z": 6.97704E-16
+        },
+        "ProfileInstance": {
+          "ConeLimit": {
+            "Swing1Motion": "ACM_Limited",
+            "Swing2Motion": "ACM_Limited"
+          },
+          "TwistLimit": {
+            "TwistMotion": "ACM_Limited"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_0",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": -8.627993,
+              "Y": -36.156487,
+              "Z": 93.33246
+            },
+            "Rotation": {
+              "Pitch": -7.156248E-15,
+              "Yaw": -89.94401,
+              "Roll": -168.20213
+            },
+            "Radius": 79.59955,
+            "Length": 93.422646,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "root",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "4E4FAB2E4A9281D31EEB5EB59DAC6F36"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_1",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": 1.7292417,
+              "Y": -3.628618,
+              "Z": 0.93862164
+            },
+            "Rotation": {
+              "Pitch": -3.2181191,
+              "Yaw": -90.0,
+              "Roll": -80.290115
+            },
+            "Radius": 12.707995,
+            "Length": 16.138754,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "pelvis",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "CD850A7F4B66A45AC71AE49C420997AF"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_10",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": 21.240557,
+              "Y": 1.4706724,
+              "Z": 2.0333438
+            },
+            "Rotation": {
+              "Pitch": 9.541664E-15,
+              "Yaw": 88.53801,
+              "Roll": -89.90744
+            },
+            "Radius": 16.81615,
+            "Length": 32.459602,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "thigh_r",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "C5F536C24FD438C5AD5C30A71BC75C6F"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_11",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": 25.44196,
+              "Y": 3.0233696,
+              "Z": 1.267145
+            },
+            "Rotation": {
+              "Pitch": 0.0,
+              "Yaw": -109.622055,
+              "Roll": -89.83045
+            },
+            "Radius": 14.095634,
+            "Length": 26.896906,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "calf_r",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "D75611F74F05F57BFD2D129EDDF29C6A"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_2",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": 11.770907,
+              "Y": -4.5550017,
+              "Z": -0.15483028
+            },
+            "Rotation": {
+              "Pitch": -9.541664E-15,
+              "Yaw": -123.550255,
+              "Roll": -88.79342
+            },
+            "Radius": 16.457787,
+            "Length": 27.236763,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "spine_03",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "A1ECD80D43613B29CE0A839BFCE6544F"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_3",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": 19.294058,
+              "Y": 6.1414247,
+              "Z": -1.8033886
+            },
+            "Rotation": {
+              "Pitch": -3.1805547E-15,
+              "Yaw": -62.784573,
+              "Roll": -82.54197
+            },
+            "Radius": 7.355768,
+            "Length": 14.500015,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "clavicle_l",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "1AED3D4F4B4D0E9EBD94C7A96CBCE958"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_4",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": 20.218884,
+              "Y": 1.1846654,
+              "Z": -2.6260827
+            },
+            "Rotation": {
+              "Pitch": -6.3611094E-15,
+              "Yaw": 92.842415,
+              "Roll": -89.599724
+            },
+            "Radius": 6.8824477,
+            "Length": 18.586098,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "lowerarm_l",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "1FE397BF4BF83E0733D1A3B4220F09E0"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_5",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": 5.443364,
+              "Y": -6.502911,
+              "Z": -0.11044908
+            },
+            "Rotation": {
+              "Pitch": 0.83205694,
+              "Yaw": -81.828896,
+              "Roll": -90.0
+            },
+            "Radius": 24.263624,
+            "Length": 25.564884,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "head",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "DBB2066443053239819E32B838F13F83"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_6",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": -19.299644,
+              "Y": -6.168397,
+              "Z": 1.8037871
+            },
+            "Rotation": {
+              "Pitch": -1.2722219E-14,
+              "Yaw": -63.020927,
+              "Roll": -82.70585
+            },
+            "Radius": 7.346319,
+            "Length": 14.503992,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "clavicle_r",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "2B2003D8462C590C82A9BD87D6580AB4"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_7",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": -20.21995,
+              "Y": -1.1585736,
+              "Z": 2.6372037
+            },
+            "Rotation": {
+              "Pitch": -3.1805547E-15,
+              "Yaw": 92.94812,
+              "Roll": -89.64127
+            },
+            "Radius": 6.887758,
+            "Length": 18.58473,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "lowerarm_r",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "9D12B5A94333134FAE258FA3024F30B4"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_8",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": -21.26202,
+              "Y": -1.469184,
+              "Z": -2.0891848
+            },
+            "Rotation": {
+              "Pitch": 0.0,
+              "Yaw": -91.19647,
+              "Roll": -89.69206
+            },
+            "Radius": 16.825878,
+            "Length": 32.459213,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "thigh_l",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "1EB98B45429F9814A84A3AB234B1E8F2"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_9",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'Palworld_-_PD_PhysicsAsset'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Palworld_-_PD_PhysicsAsset.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": -25.43782,
+              "Y": -3.0184405,
+              "Z": -1.2834252
+            },
+            "Rotation": {
+              "Pitch": 0.0,
+              "Yaw": -109.65431,
+              "Roll": -89.887375
+            },
+            "Radius": 14.098224,
+            "Length": 26.899263,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "calf_l",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "76E8BFB446284D9B1B2F70B2EA015BBB"
+  }
+]

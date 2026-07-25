@@ -1,0 +1,59 @@
+[
+  {
+    "Type": "PhysicsAsset",
+    "Name": "PA_PD_Head",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsAsset'",
+    "Package": "Pal/Content/Pal/Model/Character/Player/Body/PD/HeadPD/PA_PD_Head",
+    "Properties": {
+      "BoundsBodies": [
+        0
+      ],
+      "SkeletalBodySetups": [
+        {
+          "ObjectName": "SkeletalBodySetup'PA_PD_Head:SkeletalBodySetup_1'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/HeadPD/PA_PD_Head.1"
+        }
+      ],
+      "ThumbnailInfo": null
+    },
+    "CollisionDisableTable": []
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_1",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'PA_PD_Head'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/HeadPD/PA_PD_Head.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": 8.006505,
+              "Y": -4.7489195,
+              "Z": -0.45670047
+            },
+            "Rotation": {
+              "Pitch": -1.3195072,
+              "Yaw": 49.52214,
+              "Roll": -88.426994
+            },
+            "Radius": 18.042881,
+            "Length": 5.043421,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "head",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "009959C94D0CB642D8DEA1B1D415A621"
+  }
+]

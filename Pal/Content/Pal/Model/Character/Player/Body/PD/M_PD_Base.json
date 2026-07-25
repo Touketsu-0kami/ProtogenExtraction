@@ -1,0 +1,207 @@
+[
+  {
+    "Type": "Material",
+    "Name": "M_PD_Base",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Material'",
+    "Package": "Pal/Content/Pal/Model/Character/Player/Body/PD/M_PD_Base",
+    "Properties": {
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithMorphTargets": true,
+      "StateId": "A2689FB5-4D95D3AD-3272F7B7-B3CFFF80",
+      "TextureStreamingData": [
+        {
+          "SamplingScale": 1.0,
+          "UVChannelIndex": 0,
+          "TextureName": "Body_BC"
+        },
+        {
+          "SamplingScale": 1.0,
+          "UVChannelIndex": 0,
+          "TextureName": "Body_N"
+        },
+        {
+          "SamplingScale": 1.0,
+          "UVChannelIndex": 0,
+          "TextureName": "Body_ORM"
+        },
+        {
+          "SamplingScale": 1.0,
+          "UVChannelIndex": 0,
+          "TextureName": "T_Emissive"
+        },
+        {
+          "SamplingScale": 1.0,
+          "UVChannelIndex": 0,
+          "TextureName": "T_EV_BlankWhite_01"
+        }
+      ]
+    },
+    "LoadedMaterialResources": [],
+    "CachedExpressionData": {
+      "RuntimeEntries": {
+        "ParameterInfoSet": [
+          {
+            "Name": "Roughness Intensity",
+            "Association": "GlobalParameter",
+            "Index": -1
+          }
+        ]
+      },
+      "RuntimeEntries[1]": {
+        "ParameterInfoSet": [
+          {
+            "Name": "Emission Tint",
+            "Association": "GlobalParameter",
+            "Index": -1
+          }
+        ]
+      },
+      "RuntimeEntries[2]": {
+        "ParameterInfoSet": []
+      },
+      "RuntimeEntries[3]": {
+        "ParameterInfoSet": [
+          {
+            "Name": "BC",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          {
+            "Name": "ORM",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          {
+            "Name": "N",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          {
+            "Name": "Opacity",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          {
+            "Name": "E",
+            "Association": "GlobalParameter",
+            "Index": -1
+          }
+        ]
+      },
+      "RuntimeEntries[4]": {
+        "ParameterInfoSet": []
+      },
+      "RuntimeEntries[5]": {
+        "ParameterInfoSet": []
+      },
+      "ScalarPrimitiveDataIndexValues": [
+        -1
+      ],
+      "VectorPrimitiveDataIndexValues": [
+        -1
+      ],
+      "ScalarValues": [
+        1.0
+      ],
+      "VectorValues": [
+        {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      ],
+      "DoubleVectorValues": [],
+      "TextureValues": [
+        {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/Textures/Infinite/Body_BC.Body_BC",
+          "SubPathString": ""
+        },
+        {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/Textures/Infinite/Body_ORM.Body_ORM",
+          "SubPathString": ""
+        },
+        {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/Textures/Infinite/Body_N.Body_N",
+          "SubPathString": ""
+        },
+        {
+          "AssetPathName": "/Engine/EngineVolumetrics/Fogsheet/Materials/T_EV_BlankWhite_01.T_EV_BlankWhite_01",
+          "SubPathString": ""
+        },
+        {
+          "AssetPathName": "/Engine/Engine_MI_Shaders/T_Emissive.T_Emissive",
+          "SubPathString": ""
+        }
+      ],
+      "FontValues": [],
+      "FontPageValues": [],
+      "RuntimeVirtualTextureValues": [],
+      "ReferencedTextures": [
+        {
+          "ObjectName": "Texture2D'Body_BC'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Textures/Infinite/Body_BC.0"
+        },
+        {
+          "ObjectName": "Texture2D'Body_ORM'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Textures/Infinite/Body_ORM.0"
+        },
+        {
+          "ObjectName": "Texture2D'Body_N'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Textures/Infinite/Body_N.0"
+        },
+        {
+          "ObjectName": "Texture2D'T_EV_BlankWhite_01'",
+          "ObjectPath": "Engine/Content/EngineVolumetrics/Fogsheet/Materials/T_EV_BlankWhite_01.0"
+        },
+        {
+          "ObjectName": "Texture2D'T_Emissive'",
+          "ObjectPath": "/Engine/Engine_MI_Shaders/T_Emissive"
+        }
+      ],
+      "FunctionInfos": [],
+      "ParameterCollectionInfos": [],
+      "GrassTypes": [],
+      "MaterialLayers": {
+        "Layers": [],
+        "Blends": []
+      },
+      "DynamicParameterNames": [],
+      "QualityLevelsUsed": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "bHasMaterialLayers": false,
+      "bHasRuntimeVirtualTextureOutput": false,
+      "bHasSceneColor": false,
+      "bHasPerInstanceCustomData": false,
+      "bHasPerInstanceRandom": false,
+      "bHasVertexInterpolator": false,
+      "PropertyConnectedBitmask": 263527
+    },
+    "ReferencedTextures": [
+      {
+        "ObjectName": "Texture2D'T_EV_BlankWhite_01'",
+        "ObjectPath": "Engine/Content/EngineVolumetrics/Fogsheet/Materials/T_EV_BlankWhite_01.0"
+      },
+      {
+        "ObjectName": "Texture2D'Body_BC'",
+        "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Textures/Infinite/Body_BC.0"
+      },
+      {
+        "ObjectName": "Texture2D'Body_N'",
+        "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Textures/Infinite/Body_N.0"
+      },
+      {
+        "ObjectName": "Texture2D'Body_ORM'",
+        "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Textures/Infinite/Body_ORM.0"
+      }
+    ]
+  }
+]

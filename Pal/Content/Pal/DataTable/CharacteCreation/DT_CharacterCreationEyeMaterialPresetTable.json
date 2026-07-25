@@ -1,0 +1,204 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_CharacterCreationEyeMaterialPresetTable",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "Pal/Content/Pal/DataTable/CharacteCreation/DT_CharacterCreationEyeMaterialPresetTable",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "ScriptStruct'PalCharacterCreationEyeMaterialDataRow'",
+        "ObjectPath": "/Script/Pal"
+      }
+    },
+    "Rows": {
+      "Type001": {
+        "EyeMaterialInstance": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        }
+      },
+      "Type011": {
+        "EyeMaterialInstance": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        }
+      },
+      "Type002": {
+        "EyeMaterialInstance": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        }
+      },
+      "Type003": {
+        "EyeMaterialInstance": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        }
+      },
+      "Type004": {
+        "EyeMaterialInstance": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        }
+      },
+      "Type005": {
+        "EyeMaterialInstance": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        }
+      },
+      "Type006": {
+        "EyeMaterialInstance": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        }
+      },
+      "Type007": {
+        "EyeMaterialInstance": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        }
+      },
+      "Type008": {
+        "EyeMaterialInstance": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        }
+      },
+      "Type009": {
+        "EyeMaterialInstance": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        }
+      },
+      "Type010": {
+        "EyeMaterialInstance": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        }
+      }
+    }
+  }
+]

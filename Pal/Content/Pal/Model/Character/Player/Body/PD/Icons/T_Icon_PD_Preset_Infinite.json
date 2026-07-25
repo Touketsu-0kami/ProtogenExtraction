@@ -1,0 +1,35 @@
+[
+  {
+    "Type": "Texture2D",
+    "Name": "T_Icon_PD_Preset_Infinite",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Texture2D'",
+    "Package": "Pal/Content/Pal/Model/Character/Player/Body/PD/Icons/T_Icon_PD_Preset_Infinite",
+    "Properties": {
+      "ImportedSize": {
+        "X": 1648,
+        "Y": 2456
+      },
+      "LightingGuid": "4A6DEB65-4AB87290-BA0D73BE-5E32F74B",
+      "NeverStream": true
+    },
+    "SizeX": 412,
+    "SizeY": 614,
+    "PackedData": 1,
+    "PixelFormat": "PF_B8G8R8A8",
+    "FirstMipToSerialize": 0,
+    "Mips": [
+      {
+        "BulkData": {
+          "BulkDataFlags": "BULKDATA_SingleUse | BULKDATA_ForceInlinePayload",
+          "ElementCount": 1011872,
+          "SizeOnDisk": 1011872,
+          "OffsetInFile": "0xF79C6"
+        },
+        "SizeX": 412,
+        "SizeY": 614,
+        "SizeZ": 1
+      }
+    ]
+  }
+]

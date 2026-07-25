@@ -1,0 +1,339 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_CharacterCreationMeshPresetTable_Head",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "Pal/Content/Pal/DataTable/CharacteCreation/DT_CharacterCreationMeshPresetTable_Head",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "ScriptStruct'PalCharacterCreationMeshPresetDataRow'",
+        "ObjectPath": "/Script/Pal"
+      }
+    },
+    "Rows": {
+      "Default": {
+        "SkeletalMesh": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/HeadPD/SK_Player_PD_Base.SK_Player_PD_Base",
+          "SubPathString": ""
+        },
+        "SkeletalMesh_MaleHead": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/HeadPD/SK_Player_PD_Base.SK_Player_PD_Base",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "/Game/Pal/DataTable/CharacteCreation/T_dummy_icon.T_dummy_icon",
+          "SubPathString": ""
+        },
+        "ABPAsset": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/ABP_PD.ABP_PD_C",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 1.0,
+          "G": 1.0,
+          "B": 1.0,
+          "A": 0.941177,
+          "Hex": "F0FFFFFF"
+        },
+        "ShiftUIDisplayBodyColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayBrowColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayHairColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      },
+      "Type1": {
+        "SkeletalMesh": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/HeadPD/SK_Player_PD_Infinite.SK_Player_PD_Infinite",
+          "SubPathString": ""
+        },
+        "SkeletalMesh_MaleHead": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/HeadPD/SK_Player_PD_Infinite.SK_Player_PD_Infinite",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/Icons/T_Icon_PD_Head_Infinite.T_Icon_PD_Head_Infinite",
+          "SubPathString": ""
+        },
+        "ABPAsset": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/ABP_PD.ABP_PD_C",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        },
+        "ShiftUIDisplayBodyColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayBrowColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayHairColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      },
+      "Type2": {
+        "SkeletalMesh": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/HeadPD/SK_Player_PD_PRS.SK_Player_PD_PRS",
+          "SubPathString": ""
+        },
+        "SkeletalMesh_MaleHead": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/HeadPD/SK_Player_PD_PRS.SK_Player_PD_PRS",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/Icons/T_Icon_PD_Head_PRS.T_Icon_PD_Head_PRS",
+          "SubPathString": ""
+        },
+        "ABPAsset": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/ABP_PD.ABP_PD_C",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        },
+        "ShiftUIDisplayBodyColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayBrowColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayHairColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      },
+      "Type3": {
+        "SkeletalMesh": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/HeadPD/SK_Player_PD_Base.SK_Player_PD_Base",
+          "SubPathString": ""
+        },
+        "SkeletalMesh_MaleHead": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/HeadPD/SK_Player_PD_Base.SK_Player_PD_Base",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "/Game/Pal/DataTable/CharacteCreation/T_dummy_icon.T_dummy_icon",
+          "SubPathString": ""
+        },
+        "ABPAsset": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/ABP_PD.ABP_PD_C",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        },
+        "ShiftUIDisplayBodyColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayBrowColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayHairColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      },
+      "Type4": {
+        "SkeletalMesh": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/HeadPD/SK_Player_PD_Base_DoubleEars.SK_Player_PD_Base_DoubleEars",
+          "SubPathString": ""
+        },
+        "SkeletalMesh_MaleHead": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/HeadPD/SK_Player_PD_Base_DoubleEars.SK_Player_PD_Base_DoubleEars",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "/Game/Pal/DataTable/CharacteCreation/T_dummy_icon.T_dummy_icon",
+          "SubPathString": ""
+        },
+        "ABPAsset": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/ABP_PD.ABP_PD_C",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        },
+        "ShiftUIDisplayBodyColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayBrowColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayHairColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      },
+      "Type5": {
+        "SkeletalMesh": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/HeadPD/SK_Player_PD_Base_SharpEyes.SK_Player_PD_Base_SharpEyes",
+          "SubPathString": ""
+        },
+        "SkeletalMesh_MaleHead": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/HeadPD/SK_Player_PD_Base_SharpEyes.SK_Player_PD_Base_SharpEyes",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "/Game/Pal/DataTable/CharacteCreation/T_dummy_icon.T_dummy_icon",
+          "SubPathString": ""
+        },
+        "ABPAsset": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/ABP_PD.ABP_PD_C",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        },
+        "ShiftUIDisplayBodyColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayBrowColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayHairColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      },
+      "Type6": {
+        "SkeletalMesh": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/HeadPD/SK_Player_PD_Base_DoubleEars_SharpEyes.SK_Player_PD_Base_DoubleEars_SharpEyes",
+          "SubPathString": ""
+        },
+        "SkeletalMesh_MaleHead": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/HeadPD/SK_Player_PD_Base_DoubleEars_SharpEyes.SK_Player_PD_Base_DoubleEars_SharpEyes",
+          "SubPathString": ""
+        },
+        "IconTexture": {
+          "AssetPathName": "/Game/Pal/DataTable/CharacteCreation/T_dummy_icon.T_dummy_icon",
+          "SubPathString": ""
+        },
+        "ABPAsset": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/ABP_PD.ABP_PD_C",
+          "SubPathString": ""
+        },
+        "ShiftUIDisplayEyeColor": {
+          "R": 0.0,
+          "G": 1.0,
+          "B": 0.752941,
+          "A": 0.941177,
+          "Hex": "F000FFE1"
+        },
+        "ShiftUIDisplayBodyColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayBrowColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "ShiftUIDisplayHairColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "Type": "Texture2D",
+    "Name": "orm_empty",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Texture2D'",
+    "Package": "Pal/Content/Pal/Model/Character/Player/Body/PD/Textures/Infinite/orm_empty",
+    "Properties": {
+      "ImportedSize": {
+        "X": 52,
+        "Y": 51
+      },
+      "LightingGuid": "539C8893-4283F9C1-BFA400B9-BA663030",
+      "CompressionSettings": "TC_EditorIcon",
+      "NeverStream": true
+    },
+    "SizeX": 52,
+    "SizeY": 51,
+    "PackedData": 1,
+    "PixelFormat": "PF_B8G8R8A8",
+    "FirstMipToSerialize": 0,
+    "Mips": [
+      {
+        "BulkData": {
+          "BulkDataFlags": "BULKDATA_SingleUse | BULKDATA_ForceInlinePayload",
+          "ElementCount": 10608,
+          "SizeOnDisk": 10608,
+          "OffsetInFile": "0x338C"
+        },
+        "SizeX": 52,
+        "SizeY": 51,
+        "SizeZ": 1
+      }
+    ]
+  }
+]

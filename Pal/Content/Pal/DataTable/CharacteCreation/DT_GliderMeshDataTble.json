@@ -1,0 +1,16 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_GliderMeshDataTble",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "Pal/Content/Pal/DataTable/CharacteCreation/DT_GliderMeshDataTble",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "ScriptStruct'PalGliderMeshDataRow'",
+        "ObjectPath": "/Script/Pal"
+      }
+    },
+    "Rows": {}
+  }
+]

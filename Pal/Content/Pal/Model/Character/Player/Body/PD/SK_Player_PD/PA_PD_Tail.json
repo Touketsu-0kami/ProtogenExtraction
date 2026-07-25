@@ -1,0 +1,695 @@
+[
+  {
+    "Type": "PhysicsAsset",
+    "Name": "PA_PD_Tail",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsAsset'",
+    "Package": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail",
+    "Properties": {
+      "BoundsBodies": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "SkeletalBodySetups": [
+        {
+          "ObjectName": "SkeletalBodySetup'PA_PD_Tail:SkeletalBodySetup_1'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.7"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'PA_PD_Tail:SkeletalBodySetup_76'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.12"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'PA_PD_Tail:SkeletalBodySetup_82'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.13"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'PA_PD_Tail:SkeletalBodySetup_109'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.8"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'PA_PD_Tail:SkeletalBodySetup_110'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.9"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'PA_PD_Tail:SkeletalBodySetup_111'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.10"
+        },
+        {
+          "ObjectName": "SkeletalBodySetup'PA_PD_Tail:SkeletalBodySetup_112'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.11"
+        }
+      ],
+      "ConstraintSetup": [
+        {
+          "ObjectName": "PhysicsConstraintTemplate'PA_PD_Tail:PhysicsConstraintTemplate_75'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.5"
+        },
+        {
+          "ObjectName": "PhysicsConstraintTemplate'PA_PD_Tail:PhysicsConstraintTemplate_81'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.6"
+        },
+        {
+          "ObjectName": "PhysicsConstraintTemplate'PA_PD_Tail:PhysicsConstraintTemplate_108'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.1"
+        },
+        {
+          "ObjectName": "PhysicsConstraintTemplate'PA_PD_Tail:PhysicsConstraintTemplate_109'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.2"
+        },
+        {
+          "ObjectName": "PhysicsConstraintTemplate'PA_PD_Tail:PhysicsConstraintTemplate_110'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.3"
+        },
+        {
+          "ObjectName": "PhysicsConstraintTemplate'PA_PD_Tail:PhysicsConstraintTemplate_111'",
+          "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.4"
+        }
+      ],
+      "ThumbnailInfo": null
+    },
+    "CollisionDisableTable": [
+      {
+        "Key": {
+          "Indices": [
+            0,
+            1
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            0,
+            2
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            1,
+            2
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            0,
+            3
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            0,
+            4
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            0,
+            5
+          ]
+        },
+        "Value": false
+      },
+      {
+        "Key": {
+          "Indices": [
+            0,
+            6
+          ]
+        },
+        "Value": false
+      }
+    ]
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_108",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'PA_PD_Tail'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "Tail01_Tail1",
+        "ConstraintBone1": "Tail01_Tail1",
+        "ConstraintBone2": "pelvis",
+        "Pos2": {
+          "X": 3.814856,
+          "Y": -17.73993,
+          "Z": 6.0554635E-07
+        },
+        "PriAxis2": {
+          "X": 1.4442825E-10,
+          "Y": 5.519031E-10,
+          "Z": -1.0
+        },
+        "SecAxis2": {
+          "X": 0.58886665,
+          "Y": 0.8082302,
+          "Z": 5.311137E-10
+        },
+        "ProfileInstance": {
+          "ConeLimit": {
+            "Swing1Motion": "ACM_Limited",
+            "Swing2Motion": "ACM_Limited"
+          },
+          "TwistLimit": {
+            "TwistMotion": "ACM_Limited"
+          },
+          "AngularDrive": {
+            "TwistDrive": {
+              "bEnablePositionDrive": true,
+              "bEnableVelocityDrive": true
+            },
+            "SwingDrive": {
+              "bEnablePositionDrive": true,
+              "bEnableVelocityDrive": true
+            },
+            "AngularDriveMode": "EAngularDriveMode::TwistAndSwing"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_109",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'PA_PD_Tail'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "Tail02_Tail1",
+        "ConstraintBone1": "Tail02_Tail1",
+        "ConstraintBone2": "Tail01_Tail1",
+        "Pos2": {
+          "X": -6.731344E-08,
+          "Y": -14.212073,
+          "Z": -1.369434E-05
+        },
+        "PriAxis2": {
+          "X": 1.0,
+          "Y": 5.881399E-11,
+          "Z": 8.9976845E-12
+        },
+        "SecAxis2": {
+          "X": -5.936519E-11,
+          "Y": 0.97617954,
+          "Z": 0.2169644
+        },
+        "ProfileInstance": {
+          "AngularDrive": {
+            "TwistDrive": {
+              "bEnablePositionDrive": true,
+              "bEnableVelocityDrive": true
+            },
+            "SwingDrive": {
+              "bEnablePositionDrive": true,
+              "bEnableVelocityDrive": true
+            },
+            "AngularDriveMode": "EAngularDriveMode::TwistAndSwing"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_110",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'PA_PD_Tail'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "Tail03_Tail1",
+        "ConstraintBone1": "Tail03_Tail1",
+        "ConstraintBone2": "Tail02_Tail1",
+        "Pos2": {
+          "X": -1.2580429E-07,
+          "Y": -23.782679,
+          "Z": -6.388466E-06
+        },
+        "PriAxis2": {
+          "X": 1.0,
+          "Y": -5.728098E-11,
+          "Z": 1.2151025E-11
+        },
+        "SecAxis2": {
+          "X": 5.6359514E-11,
+          "Y": 0.88524705,
+          "Z": -0.46512118
+        },
+        "ProfileInstance": {
+          "AngularDrive": {
+            "TwistDrive": {
+              "bEnablePositionDrive": true,
+              "bEnableVelocityDrive": true
+            },
+            "SwingDrive": {
+              "bEnablePositionDrive": true,
+              "bEnableVelocityDrive": true
+            },
+            "AngularDriveMode": "EAngularDriveMode::TwistAndSwing"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_111",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'PA_PD_Tail'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "Tail04_Tail1",
+        "ConstraintBone1": "Tail04_Tail1",
+        "ConstraintBone2": "Tail03_Tail1",
+        "Pos2": {
+          "X": -5.859477E-08,
+          "Y": -15.556729,
+          "Z": 7.974983E-06
+        },
+        "PriAxis2": {
+          "X": 1.0,
+          "Y": 8.983831E-14,
+          "Z": 1.6326697E-14
+        },
+        "SecAxis2": {
+          "X": -8.468313E-14,
+          "Y": 0.9793546,
+          "Z": -0.20214969
+        },
+        "ProfileInstance": {
+          "AngularDrive": {
+            "TwistDrive": {
+              "bEnablePositionDrive": true,
+              "bEnableVelocityDrive": true
+            },
+            "SwingDrive": {
+              "bEnablePositionDrive": true,
+              "bEnableVelocityDrive": true
+            },
+            "AngularDriveMode": "EAngularDriveMode::TwistAndSwing"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_75",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'PA_PD_Tail'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "thigh_l",
+        "ConstraintBone1": "thigh_l",
+        "ConstraintBone2": "pelvis",
+        "Pos2": {
+          "X": -2.2564821,
+          "Y": -0.7973074,
+          "Z": -10.800359
+        },
+        "PriAxis2": {
+          "X": 0.9996263,
+          "Y": 0.027337559,
+          "Z": -1.1236141E-09
+        },
+        "SecAxis2": {
+          "X": -0.027337559,
+          "Y": 0.9996263,
+          "Z": 4.461896E-09
+        },
+        "ProfileInstance": {
+          "ConeLimit": {
+            "Swing1Motion": "ACM_Limited",
+            "Swing2Motion": "ACM_Limited"
+          },
+          "TwistLimit": {
+            "TwistMotion": "ACM_Limited"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "PhysicsConstraintTemplate",
+    "Name": "PhysicsConstraintTemplate_81",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'PhysicsConstraintTemplate'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'PA_PD_Tail'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.0"
+    },
+    "Properties": {
+      "DefaultInstance": {
+        "JointName": "thigh_r",
+        "ConstraintBone1": "thigh_r",
+        "ConstraintBone2": "pelvis",
+        "Pos2": {
+          "X": -2.2564454,
+          "Y": -0.79730403,
+          "Z": 10.800401
+        },
+        "PriAxis2": {
+          "X": -0.9996263,
+          "Y": -0.027337555,
+          "Z": -1.4988024E-07
+        },
+        "SecAxis2": {
+          "X": 0.027337555,
+          "Y": -0.9996263,
+          "Z": -4.4612016E-09
+        },
+        "ProfileInstance": {
+          "ConeLimit": {
+            "Swing1Motion": "ACM_Limited",
+            "Swing2Motion": "ACM_Limited"
+          },
+          "TwistLimit": {
+            "TwistMotion": "ACM_Limited"
+          }
+        }
+      }
+    }
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_1",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'PA_PD_Tail'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": -3.0671363,
+              "Y": -1.3573647,
+              "Z": 0.2584575
+            },
+            "Rotation": {
+              "Pitch": 87.91463,
+              "Yaw": -25.217512,
+              "Roll": 64.76785
+            },
+            "Radius": 6.835457,
+            "Length": 0.09129715,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "pelvis",
+      "PhysicsType": "PhysType_Kinematic",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "24F0C85E4451C6B89A335D8755599086"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_109",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'PA_PD_Tail'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": 1.6276095E-05,
+              "Y": -0.34250417,
+              "Z": 1.0976964
+            },
+            "Rotation": {
+              "Pitch": -25.70315,
+              "Yaw": -90.0,
+              "Roll": -90.00017
+            },
+            "Radius": 5.863716,
+            "Length": 0.0,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "DefaultInstance": {
+        "LinearDamping": 1.0,
+        "AngularDamping": 100.0,
+        "bEnableGravity": false
+      },
+      "BoneName": "Tail01_Tail1",
+      "PhysicsType": "PhysType_Kinematic",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "E57A3B5A47C1C5ABBB220E9EA3C3296F"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_110",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'PA_PD_Tail'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": -2.729686E-08,
+              "Y": -0.017379718,
+              "Z": -0.11326071
+            },
+            "Rotation": {
+              "Pitch": 30.207903,
+              "Yaw": -90.0,
+              "Roll": -3.780267E-07
+            },
+            "Radius": 7.75,
+            "Length": 0.0,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "DefaultInstance": {
+        "LinearDamping": 1.0,
+        "AngularDamping": 100.0,
+        "bEnableGravity": false
+      },
+      "BoneName": "Tail02_Tail1",
+      "PhysicsType": "PhysType_Simulated",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "AA7CAD874CE33964679BCC86B66EE939"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_111",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'PA_PD_Tail'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Rotation": {
+              "Pitch": -0.0,
+              "Yaw": -90.0,
+              "Roll": 0.0
+            },
+            "Radius": 8.25,
+            "Length": 0.0,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "DefaultInstance": {
+        "LinearDamping": 1.0,
+        "AngularDamping": 10.0
+      },
+      "BoneName": "Tail03_Tail1",
+      "PhysicsType": "PhysType_Simulated",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "F409F66348D49B683DD9DDAB11FDE81D"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_112",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'PA_PD_Tail'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": 4.2637495E-07,
+              "Y": 0.044623606,
+              "Z": 0.011541306
+            },
+            "Rotation": {
+              "Pitch": 9.991948E-15,
+              "Yaw": 180.0,
+              "Roll": -87.32028
+            },
+            "Radius": 6.38286,
+            "Length": 0.0,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "DefaultInstance": {
+        "LinearDamping": 1.0,
+        "AngularDamping": 10.0
+      },
+      "BoneName": "Tail04_Tail1",
+      "PhysicsType": "PhysType_Simulated",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "3A88C47342230A8FFCE0AF8D7F2F4A61"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_76",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'PA_PD_Tail'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": -21.537643,
+              "Y": 1.3926266,
+              "Z": -2.1031232
+            },
+            "Rotation": {
+              "Pitch": -9.541664E-15,
+              "Yaw": -91.196205,
+              "Roll": -89.69205
+            },
+            "Radius": 15.685509,
+            "Length": 27.920666,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "thigh_l",
+      "PhysicsType": "PhysType_Kinematic",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "3DB8720744CFC65775AA35B0FDACCE15"
+  },
+  {
+    "Type": "SkeletalBodySetup",
+    "Name": "SkeletalBodySetup_82",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SkeletalBodySetup'",
+    "Outer": {
+      "ObjectName": "PhysicsAsset'PA_PD_Tail'",
+      "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/SK_Player_PD/PA_PD_Tail.0"
+    },
+    "Properties": {
+      "AggGeom": {
+        "SphylElems": [
+          {
+            "Center": {
+              "X": 21.51604,
+              "Y": -1.3911308,
+              "Z": 2.0469155
+            },
+            "Rotation": {
+              "Pitch": 9.541664E-15,
+              "Yaw": 88.53828,
+              "Roll": -89.90745
+            },
+            "Radius": 15.425716,
+            "Length": 26.921055,
+            "RestOffset": 0.0,
+            "Name": "None",
+            "bContributeToMass": true,
+            "CollisionEnabled": "ECollisionEnabled::QueryAndPhysics"
+          }
+        ]
+      },
+      "BoneName": "thigh_r",
+      "PhysicsType": "PhysType_Kinematic",
+      "CollisionTraceFlag": "CTF_UseSimpleAsComplex"
+    },
+    "BodySetupGuid": "A4F5887344F82DDEA007F680E091CEF4"
+  }
+]

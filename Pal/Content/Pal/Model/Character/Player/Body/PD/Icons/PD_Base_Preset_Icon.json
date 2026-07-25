@@ -1,0 +1,35 @@
+[
+  {
+    "Type": "Texture2D",
+    "Name": "PD_Base_Preset_Icon",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Texture2D'",
+    "Package": "Pal/Content/Pal/Model/Character/Player/Body/PD/Icons/PD_Base_Preset_Icon",
+    "Properties": {
+      "ImportedSize": {
+        "X": 1648,
+        "Y": 2456
+      },
+      "LightingGuid": "FFE79CE1-4CC0E686-3F84F18D-36F93569",
+      "NeverStream": true
+    },
+    "SizeX": 412,
+    "SizeY": 614,
+    "PackedData": 1,
+    "PixelFormat": "PF_B8G8R8A8",
+    "FirstMipToSerialize": 0,
+    "Mips": [
+      {
+        "BulkData": {
+          "BulkDataFlags": "BULKDATA_SingleUse | BULKDATA_ForceInlinePayload",
+          "ElementCount": 1011872,
+          "SizeOnDisk": 1011872,
+          "OffsetInFile": "0xF79A2"
+        },
+        "SizeX": 412,
+        "SizeY": 614,
+        "SizeZ": 1
+      }
+    ]
+  }
+]

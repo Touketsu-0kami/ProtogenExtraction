@@ -1,0 +1,227 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_CharacterCreationMakeInfoPreset",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "Pal/Content/Pal/DataTable/CharacteCreation/DT_CharacterCreationMakeInfoPreset",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "ScriptStruct'PalCharacterCreationPresetDataRow'",
+        "ObjectPath": "/Script/Pal"
+      }
+    },
+    "Rows": {
+      "TypeA_001": {
+        "MakeInfo": {
+          "BodyMeshName": "TypeA",
+          "HeadMeshName": "Type1",
+          "HairMeshName": "Type1",
+          "EquipmentBodyMeshName": "Default_EquipBody",
+          "EquipmentHeadMeshName": "Default_EquipHead",
+          "OverrideEquipmentInfo": {
+            "Head": "None",
+            "Body": "None",
+            "Glider": "None",
+            "Weapon": [],
+            "Pal": []
+          },
+          "DisableHeadDressingFlag": false,
+          "DisableBodyDressingFlag": false,
+          "DisableGliderDressingFlag": false,
+          "ArmVolume": 0.0,
+          "TorsoVolume": 0.0,
+          "LegVolume": 0.0,
+          "HairColor": {
+            "R": 0.597202,
+            "G": 0.23074,
+            "B": 0.23074,
+            "A": 1.0,
+            "Hex": "CB8484"
+          },
+          "BrowColor": {
+            "R": 0.597202,
+            "G": 0.23074,
+            "B": 0.23074,
+            "A": 1.0,
+            "Hex": "CB8484"
+          },
+          "BodyColor": {
+            "R": 0.921875,
+            "G": 0.474172,
+            "B": 0.398519,
+            "A": 1.0,
+            "Hex": "F6B7AA"
+          },
+          "BodySubsurfaceColor": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "EyeColor": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "EyeMaterialName": "None",
+          "VoiceID": 5,
+          "SkinInfo": {
+            "Head": "None",
+            "Body": "None",
+            "Glider": "None",
+            "Weapon": [],
+            "Pal": []
+          }
+        },
+        "IconTexture": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/Icons/T_Icon_PD_Preset_Infinite.T_Icon_PD_Preset_Infinite",
+          "SubPathString": ""
+        }
+      },
+      "TypeB_001": {
+        "MakeInfo": {
+          "BodyMeshName": "TypeB",
+          "HeadMeshName": "Type2",
+          "HairMeshName": "Type1",
+          "EquipmentBodyMeshName": "Default_EquipBody",
+          "EquipmentHeadMeshName": "Default_EquipBody",
+          "OverrideEquipmentInfo": {
+            "Head": "None",
+            "Body": "None",
+            "Glider": "None",
+            "Weapon": [],
+            "Pal": []
+          },
+          "DisableHeadDressingFlag": false,
+          "DisableBodyDressingFlag": false,
+          "DisableGliderDressingFlag": false,
+          "ArmVolume": 0.0,
+          "TorsoVolume": 0.0,
+          "LegVolume": 0.0,
+          "HairColor": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "BrowColor": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "BodyColor": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "BodySubsurfaceColor": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "EyeColor": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "EyeMaterialName": "None",
+          "VoiceID": 0,
+          "SkinInfo": {
+            "Head": "None",
+            "Body": "None",
+            "Glider": "None",
+            "Weapon": [],
+            "Pal": []
+          }
+        },
+        "IconTexture": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/Icons/T_Icon_PD_Preset_PRS.T_Icon_PD_Preset_PRS",
+          "SubPathString": ""
+        }
+      },
+      "TypeC_001": {
+        "MakeInfo": {
+          "BodyMeshName": "TypeC",
+          "HeadMeshName": "Type3",
+          "HairMeshName": "Type1",
+          "EquipmentBodyMeshName": "Default_EquipBody",
+          "EquipmentHeadMeshName": "Default_EquipBody",
+          "OverrideEquipmentInfo": {
+            "Head": "None",
+            "Body": "None",
+            "Glider": "None",
+            "Weapon": [],
+            "Pal": []
+          },
+          "DisableHeadDressingFlag": false,
+          "DisableBodyDressingFlag": false,
+          "DisableGliderDressingFlag": false,
+          "ArmVolume": 0.0,
+          "TorsoVolume": 0.0,
+          "LegVolume": 0.0,
+          "HairColor": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "BrowColor": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "BodyColor": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "BodySubsurfaceColor": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "EyeColor": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "EyeMaterialName": "None",
+          "VoiceID": 0,
+          "SkinInfo": {
+            "Head": "None",
+            "Body": "None",
+            "Glider": "None",
+            "Weapon": [],
+            "Pal": []
+          }
+        },
+        "IconTexture": {
+          "AssetPathName": "/Game/Pal/Model/Character/Player/Body/PD/Icons/PD_Base_Preset_Icon.PD_Base_Preset_Icon",
+          "SubPathString": ""
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_FB_Eyes",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Package": "Pal/Content/Pal/Model/Character/Player/Body/PD/MI_FB_Eyes",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_FP_PD_Eyes'",
+        "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/M_FP_PD_Eyes.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "Rows Columns",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "955FF488-45845793-E31D5B93-36D1AA0D"
+        },
+        {
+          "ParameterInfo": {
+            "Name": "RefractionDepthBias",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "Tint",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 6.711218,
+            "B": 10.0,
+            "A": 0.0,
+            "Hex": "00FFFF"
+          },
+          "ExpressionGUID": "EBCE70D6-4541D869-AAE55186-E35B1A27"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterInfo": {
+            "Name": "FB Texture",
+            "Association": "GlobalParameter",
+            "Index": -1
+          },
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_FB_PD_Blink'",
+            "ObjectPath": "Pal/Content/Pal/Model/Character/Player/Body/PD/Textures/T_FB_PD_Blink.0"
+          },
+          "ExpressionGUID": "BB9AA856-4A0AAC35-12883389-E9599186"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_Translucent",
+        "OpacityMaskClipValue": 0.3333
+      },
+      "TextureStreamingData": [
+        {
+          "SamplingScale": 0.125,
+          "UVChannelIndex": 0,
+          "TextureName": "T_FB_PD_Blink"
+        },
+        {
+          "SamplingScale": 1.0,
+          "UVChannelIndex": 0,
+          "TextureName": "T_Gradient"
+        }
+      ]
+    },
+    "LoadedMaterialResources": [],
+    "CachedData": {
+      "ParentLayerIndexRemap": []
+    }
+  }
+]
